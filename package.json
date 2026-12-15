@@ -1,0 +1,5 @@
+{
+  "name": "mmomm-reviewer-pilot",
+  "private": true,
+  "dependencies": { "ms": "2.1.2" }
+}
