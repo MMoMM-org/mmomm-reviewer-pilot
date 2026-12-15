@@ -4,6 +4,9 @@
 #
 # A pull request that touches one of these paths cannot merge without a
 # review by the code owner: the guard of the default branch requires it.
+#
+# Not listed: reviewer.dependencyFiles of baseline.json. The PR reviewer
+# holds those files, so that a safe Dependabot update can merge.
 
 /.github/workflows @MMoMM-org
 /.github/actions @MMoMM-org
@@ -17,9 +20,6 @@ CLAUDE.md @MMoMM-org
 AGENTS.md @MMoMM-org
 .mcp.json @MMoMM-org
 baseline.json @MMoMM-org
-package.json @MMoMM-org
-package-lock.json @MMoMM-org
-npm-shrinkwrap.json @MMoMM-org
 yarn.lock @MMoMM-org
 pnpm-lock.yaml @MMoMM-org
 .npmrc @MMoMM-org
